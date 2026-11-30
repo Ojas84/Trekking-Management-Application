@@ -1,0 +1,9 @@
+body {
+    margin: 0;
+    background-color: #121212;
+    min-height: 100vh;
+}
+
+#app {
+    min-height: 100vh;
+}

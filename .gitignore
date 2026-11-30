@@ -1,0 +1,43 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local database
+*.db
+*.sqlite
+*.sqlite3
+Backend/instance/
+
+# Generated exports
+Backend/exports/
+
+# Celery generated files
+celerybeat-schedule*
+Backend/celerybeat-schedule*
+
+# Frontend
+Frontend/node_modules/
+Frontend/dist/
+
+# Editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+"@ | Set-Content .gitignore

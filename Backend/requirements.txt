@@ -1,0 +1,36 @@
+# Install Virtual Environent
+
+python -m venv .venv
+.venv\Scripts\activate
+pip list
+
+# Install Node Moules
+
+npm install
+
+# Complete startup sequence
+
+Terminal 1 -
+
+cd backend
+.venv\Scripts\activate
+python app.py
+
+Terminal 2 -
+cd frontend
+npm install      # only fr the first time
+npm run dev
+
+# start docker desktop
+
+Terminal 3 -
+
+cd backend
+.venv\Scripts\activate
+celery -A app.celery worker --pool=solo --loglevel=info
+
+Terminal 4 -
+
+cd backend
+.venv\Scripts\activate
+celery -A app.celery beat --loglevel=info
